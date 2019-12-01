@@ -1,1 +1,2 @@
 - [Configuration](https://github.com/dmhendricks/nodejs-simple-message-relay/wiki/Configuration)
+- [Client-Side Example Code](https://github.com/dmhendricks/nodejs-simple-message-relay/wiki/Client-Side-Example-Code)
