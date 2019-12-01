@@ -1,3 +1,1 @@
-# Node.js Simple Message Relay - Wiki
-
-_Coming soon._
+- [Configuration](https://github.com/dmhendricks/nodejs-simple-message-relay/wiki/Configuration)
